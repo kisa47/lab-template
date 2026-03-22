@@ -4,6 +4,7 @@
 - [Синтаксис Markdown](./extra/markdown-and-extensions.md)
 - [Основные команды и работа в терминале Linux](./extra/cli-commands.md)
 - [Система контроля версий Git](./extra/git.md)
+- [SSH](./extra/ssh.md)
 
 ## Требования к выполнению работы
 
