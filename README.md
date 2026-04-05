@@ -5,6 +5,7 @@
 - [Основные команды и работа в терминале Linux](./extra/cli-commands.md)
 - [Система контроля версий Git](./extra/git.md)
 - [SSH](./extra/ssh.md)
+- [Docker](./extra/docker.md)
 
 ## Требования к выполнению работы
 
