@@ -6,6 +6,7 @@
 - [Система контроля версий Git](./extra/git.md)
 - [SSH](./extra/ssh.md)
 - [Docker](./extra/docker.md)
+- [Docker Compose](./extra/docker-compose.md)
 
 ## Требования к выполнению работы
 
