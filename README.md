@@ -7,6 +7,7 @@
 - [SSH](./extra/ssh.md)
 - [Docker](./extra/docker.md)
 - [Docker Compose](./extra/docker-compose.md)
+- [SpaceVM](https://docs.spacevm.ru/docs/latest/)
 
 ## Требования к выполнению работы
 
